@@ -1,0 +1,129 @@
+html {
+  scroll-behavior: smooth;
+}
+*:not(code) {
+  font-family: Verdana;
+}
+body {
+  line-height: 1.7;
+  
+  
+    background-color: #181818;
+
+}
+#navbar {
+  position: fixed;
+  top: 0; 
+  left: 0; /* <- No negative shift */
+  width: 377px;
+  box-sizing: border-box;
+  height: 100%; 
+background: linear-gradient(#0f5132, #1a7a3f);  
+border: 2px double black;
+  padding-left: 30px; /* <- Let header & content manage their own padding */
+}
+
+#main-doc, footer {
+  
+  margin-left: 360px;
+  position: relative;
+  top:-10px;
+  padding: 20px;
+  padding-left: 50px;
+  color: white;
+  z-index: -1;
+  
+}
+
+p, li, code, th, td, address {
+  font-size: 20px;
+}
+
+pre {
+  background-color:  black;
+  border-radius: 15px;
+  padding: 20px;
+
+}
+
+@media (max-width: 1200px) {
+    pre {
+    white-space: pre-wrap;  /* enables wrapping */
+    word-wrap: break-word;  /* ensures long words break */
+    overflow-wrap: break-word; /* modern synonym */
+  }
+}
+
+section, address {
+  padding-bottom: 80px;
+  margin: 80px 0;
+  padding: 0 50px 80px 50px;
+  
+}
+section {
+  border-bottom: 4px solid white;
+}
+address {
+  padding: 30px;
+}
+address a {
+  color: lightblue;
+}
+
+h2 {
+  font-size: 35px;
+}
+
+td, th {
+  padding: 15px;
+  border: 1px solid white;
+}
+
+thead th {
+  background-color: black;
+}
+
+#navbar ul li {
+  list-style: none; 
+  box-sizing: border-box;
+  width: 373px;
+  padding: 0 10px 0.5em;
+  padding-left: 50px;
+  margin-left: -70px;
+  height: 90px;
+
+  max-height: 90px;
+  font-size: 16px;
+  margin-top: -19px;
+color: #cce7cc;  
+}
+
+#navbar header {
+  height: 160px;
+  position: relative;
+  width: 100%;     /* Fill full navbar width */
+  margin: 0;       /* Reset weird spacing */
+  padding: 0px;
+  box-sizing: border-box;
+color: #cce7cc;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: black;
+  font-size: 0.7em;
+}
+#navbar ul li:hover {
+  background-color: orange;
+  color: black;
+  font-size: 18px;
+}
+.divider {
+  position: fixed;
+border-color: #a4f9b0;  width: 378px;
+  height: 0;
+  left: -3px;
+}
+footer {
+  height: 500px;
+}

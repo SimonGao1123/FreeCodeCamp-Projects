@@ -1,0 +1,267 @@
+@media only screen and (max-width: 720px) {
+  /* Adjust header padding and font size */
+  header {
+    padding: 0 20px;
+  }
+}
+#form-wrap, section#contact-us {
+  background-color: lightgray;
+
+  width: 105%;
+  padding-top: 40px;
+  position: relative;
+  left: -10px;
+  z-index: 0;
+  
+}
+form {
+  padding-bottom: 40px;
+}
+input, button {
+  padding: 10px 30px;
+}
+#submit, #submit2, button {
+  border: 0;
+  border-radius: 0;
+  background-color: orange;
+}
+#submit:hover, #submit2:hover, button:hover {
+  background-color: yellow;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+header {
+  display:flex;
+  position: fixed;
+  justify-content: space-between; 
+  align-items: center;
+  background-color: white;
+  width:100%;
+  left: -8px;
+  top: -3px;
+  padding: 0 40px;
+  margin-right: 30px;
+  z-index: 1000;
+
+}
+header img {
+  position: relative;
+  top: 4px;
+}
+#features {
+  scroll-margin-top: 130px; 
+}
+#nav-bar {
+  display: flex;
+  
+  font-size: 1.6em;
+  font-weight: bold;
+    flex-wrap: wrap;
+}
+#nav-bar a {
+  height: 100%;
+  box-sizing: border-box;
+  padding: 30px 15vh;
+  transition: background-color 0.3s;
+  text-align: right;
+}
+#nav-bar a:hover {
+  background-color: red;
+
+}
+#nav-bar a:active {
+  background-color: orange;
+
+}
+#nav-bar a {
+  color: black;
+  text-decoration: none;
+}
+#feature-body {
+  display: grid;
+  grid-template-columns: calc(1fr-500px) 1fr calc(1fr-500px);
+  
+}
+.featurebox {
+  display: flex;
+  align-items: center; 
+  gap: 5vh; 
+  grid-column: 2 / 3;
+  font-size: 1.3em;
+}
+
+main {
+  padding-top: 130px;
+
+}
+
+#feature-head h1, #contact-us h1 {
+  width: max-content;
+  margin: 0 auto;
+  margin-bottom: 35px;
+}
+#feature-head {
+  margin-top: 35px;
+}
+#form, #formEnd {
+  display: flex;
+  margin-top: 15px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+#feature-vid {
+  margin-top: 100px;
+}
+#feature-vid h1 {
+  width: max-content;
+  margin: 30px auto;
+
+  
+}
+#video {
+  display: block;
+  margin: 0 auto; 
+}
+
+#reviews {
+  scroll-margin-top: 130px; 
+
+}
+.review-wrap {
+  display: grid;
+  grid-template-columns: 1fr 800px 1fr;
+  gap: 30px;
+  justify-items: center;
+}
+
+.reviewtext:first-child {
+  margin-top: 40px;
+}
+.reviewtext {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  padding: 30px;
+  font-size: 1.4em;
+  border: 1px solid black;
+  box-shadow: 15px 15px 0 5px black;
+  margin-bottom: 40px;
+  z-index: -10;
+}
+.reviewtext:before {
+  content:'“';
+  position: absolute;
+  font-size: 3em;
+  top: -40px;
+  background-color: white;
+  padding: 5px;
+  font-weight: bold;
+}
+
+
+#reviewtop {
+  border-bottom: 2px solid black;
+  padding-left: 30px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+#reviews h1 {
+  margin-bottom: 0;
+  margin-left: 30px;
+  margin-top: 100px;
+}
+
+#reviewtopfunc {
+  display: flex;
+  margin-bottom: -40px;
+  margin-left: auto;
+  gap: 8vh;
+  margin-right: 8vh;
+  
+}
+
+.review {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: calc(1fr-400px) 1fr calc(1fr-400px);
+  margin-top: 30px;
+  margin-bottom: 100px;
+}
+#pricing {
+  grid-column: 2/3;
+  scroll-margin-top: 230px; 
+  display: flex;
+  gap: 30px;
+}
+.price {
+  border: 1px solid black;
+  padding: 0;
+  text-align: center;
+  width: 460px;
+  height: 550px;
+  line-height: 1.6;
+  font-size: 1.4em;
+  border-radius: 20px;
+}
+.price p {
+  margin: 20px;
+}
+.phead {
+  border-bottom: 1px solid black;
+  border-top: 1px solid transparent;
+  margin-bottom: 30px;
+  border-radius: 20px 20px 0 0;
+
+
+  width: 460px;
+  height: 15%;
+}
+
+.price-head {
+  margin: 100px auto 0 auto;
+  width: max-content;
+}
+.r {
+  background-color: red;
+}
+.o {
+  background-color: orange;
+}
+.y {
+  background-color: yellow;
+}
+
+#privDiv {
+  display: flex;
+  gap: 30px;
+  margin-bottom: -20px;
+  justify-content: flex-end;
+}
+#privacy {
+  font-size: 1.1em;
+  background-color: lightgray;
+  padding: 20px;
+  padding-bottom: 10px;
+  width: 99%;
+  padding-right: 40px;
+  position: relative;
+  left: -10px;
+  top: 10px;
+  text-align: right;
+}

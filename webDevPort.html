@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <title class="project-title">Simon's WebDev Portfolio</title>
+    <link rel="stylesheet" href="./webDevPort.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet" />  
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></head>  
+
+  <body>
+
+    <nav id="navbar">
+      <h1>SIMON GAO</h1>
+    <!--Normal Dropdown-->
+      <ul class="navList">
+        <li><a   href="#welcome-section">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    <!--Mobile Dropdown-->
+      <div id="navbarMob">
+        <button id="menuButton">☰</button>
+        <ul id="listdown">
+          <li><a href="#welcome-section">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="welcome-section">
+      <h1>Hello, I am Simon</h1>
+      <p>welcome to my web dev portfolio</p>
+    </section>
+
+
+    <section id="projects">
+      <h1><u>Projects</u></h1>
+      <div id="projectContainer">
+        <div class="container 1">
+          <a target="_blank" href="ZiyuanyuanContactForm.html">
+            <img src="images/ZiyuanyuanContactForm.png" alt="Ziyuanyuan13 Website" loading="lazy"/>
+            <div class="plabel">
+              <h3>Ziyuanyuan13 Portfolio Website</h3>
+            </div>
+          </a>
+        </div>
+        <div class="container 2">
+          <a target="_blank" href="TechnicalDoc.html">
+            <img src="images/javaTechDoc.png" alt="java tutorial page" loading="lazy"/>
+            <div class="plabel">
+              <h3>Java Technical Documentation Page</h3>
+            </div>
+                      </a>
+
+        </div>
+        <div class="container 3">
+          <a target="_blank" href="TributePage.html">
+            <img src="images/concernedTribute.png" alt="ConcernedApe Tribute" loading="lazy"/>
+            <div class="plabel">
+              <h3>ConcernedApe Tribute Page</h3>
+            </div>
+          </a>
+        </div>
+        <div class="container 4">
+  <a target="_blank" href="ProductLanding.html">
+    <img src="images/prodLanding.png" alt="Sunscreen landing page" loading="lazy"/>
+    <div class="plabel">
+      <h3>Sunscreen Product Landing Page</h3>
+    </div>
+  </a>       <!-- ← Close the anchor here -->
+</div>
+</div>
+    </section>
+
+
+    <section id="contact">
+      <h1>Lets Keep in Touch...</h1>
+      <p>Which one of these works best with you?</p>
+      <div class="contactLogo">
+        <a id="profile-link" class="github" href="https://github.com/SimonGao1123" target="_blank">
+          GitHub <i class="fab fa-github"></i>
+        </a>  
+        <a class="instagram" href="https://www.instagram.com/wath_uh?igsh=MWJ4anNiOXZ6Y28xbQ%3D%3D&utm_source=qr" target="_blank" aria-label="Instagram">
+          Instagram <i class="fab fa-instagram"></i>
+        </a>
+        <a class="email"href="mailto:simongao398@gmail.com" aria-label="Email">
+  Email <i class="fas fa-envelope"></i>
+</a>
+<a class="linkedin" href="https://www.linkedin.com/in/simon-gao-951b772bb/" target="_blank" aria-label="LinkedIn">
+  LinkedIn <i class="fab fa-linkedin"></i>
+</a>
+      </div>
+      </div>
+      <footer>
+    <p>This profile was made by Simon Gao using freecodecamp.org</p>
+    </div>
+  </footer>
+    </section>
+
+    <script>
+  const navbar = document.getElementById('navbar');
+  let lastScrollY = window.scrollY;
+
+  window.addEventListener('scroll', () => {
+    const currentScrollY = window.scrollY;
+
+    if (Math.abs(currentScrollY - lastScrollY) < 5) return; // Skip small scrolls
+
+    if (currentScrollY > lastScrollY && currentScrollY > 50) {
+      // Scrolling down
+      navbar.style.opacity = '1';
+    } else {
+      // Scrolling up
+      navbar.style.opacity = '0';
+    }
+
+    lastScrollY = currentScrollY;
+  });
+</script>
+<script>
+  const menuButton = document.getElementById("menuButton");
+  const listdown = document.getElementById("listdown");
+
+  menuButton.addEventListener("click", () => {
+    listdown.classList.toggle("show");
+  });
+
+  // Optional: close the menu when a link is clicked (for better UX on mobile)
+  const mobileLinks = listdown.querySelectorAll("a");
+  mobileLinks.forEach(link => {
+    link.addEventListener("click", () => {
+      listdown.classList.remove("show");
+    });
+  });
+</script>
+
+  </body>
+  
+</html>

@@ -1,0 +1,93 @@
+body {
+  background-image: url(https://pbs.twimg.com/media/F-lrS_zXgAA7FPE?format=jpg&name=4096x4096);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 20px 0;
+  font-family: "Georgia", serif;
+}
+
+main {
+  background-color: rgba(146, 168, 209, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  min-width: 300px;
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 30px;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+form {
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 2em;
+}
+
+fieldset {
+  border: none;
+  border-top: 1px solid rgb(50, 50, 50);
+  padding-top: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0 0.25rem;
+  font-weight: bold;
+}
+
+.block {
+  width: 100%;
+  max-width: 400px;
+  padding: 6px;
+  margin: 0 0 1rem 0;
+}
+
+textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-family: inherit;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+input[id="submit"] {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  background: linear-gradient(180deg, rgb(146, 168, 209), rgb(0, 0, 50));
+  border: none;
+  color: rgb(100, 250, 100);
+  display: block;
+  margin: 2rem auto 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+input[id="submit"]:hover {
+  background: linear-gradient(180deg, rgb(100, 130, 180), rgb(0, 0, 30));
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #0059ff;
+  background-color: #f0f8ff;
+}

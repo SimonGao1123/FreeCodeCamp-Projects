@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ziyuanyuan Contact Form</title>
+  <link rel="stylesheet" href="ZiyuanyuanContactForm.css">
+</head>
+<body>
+  <main>
+    <h1 id="title">Ziyuanyuan Portfolio Closing Survey</h1>
+    <p id="description">Form to contact Ziyuanyuan for business or various other purposes</p>
+
+    <form id="survey-form" method="post">
+      <fieldset id="personalQ">
+        <label for="name" id="name-label">Enter Your Name:</label>
+        <input class="block" placeholder="e.g. Simon Gao" required id="name" name="Name" type="text"/>
+
+        <label for="email" id="email-label">Enter Your Email:</label>
+        <input class="block" placeholder="e.g. simon@gmail.com" required id="email" name="Email" type="email"/>
+
+        <label for="number" id="number-label">Enter Your Phone Number (optional):</label>
+        <input class="block" id="number" placeholder="e.g. 999-999-9999" name="Phone" type="number" min="1000000000" max="9999999999"/>
+      </fieldset>
+
+      <fieldset id="purpose">
+        <label for="dropdown">Select Your Purpose:</label>
+        <select id="dropdown" class="block" name="Purpose">
+          <option value="0">Business Purposes</option>
+          <option value="1">Feedback of Website/Art</option>
+          <option value="2">Question</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Select How You Prefer to be Contacted:</legend>
+        <label><input type="radio" name="howContact" value="0" checked> Email</label>
+        <label><input type="radio" name="howContact" value="1"> Phone Call</label>
+        <label><input type="radio" name="howContact" value="2"> In Person</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Who Do You Want to be Contacted By:</legend>
+        <label><input id="Simon" type="checkbox" name="whoCont" value="0"> Simon (Website Designer)</label>
+        <label><input id="Judy" checked type="checkbox" name="whoCont" value="1"> Judy (Artist)</label>
+      </fieldset>
+
+      <fieldset id="addComments">
+        <label for="addCom">Additional Comments:</label>
+        <textarea id="addCom" name="addCom" cols="40" rows="3" placeholder="Additional Comments/Concerns"></textarea>
+      </fieldset>
+
+      <input id="submit" type="submit" value="Submit Form"/>
+    </form>
+
+    <p>Website designed by Simon Gao<br><br>Ziyuanyuan Website</p>
+  </main>
+</body>
+</html>

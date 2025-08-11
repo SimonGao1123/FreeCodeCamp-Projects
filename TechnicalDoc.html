@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="TechnicalDoc.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <div id="navSec">
+        <nav id="navbar">
+            <header><h1>Java Basics</h1></header>
+            <div class="divider"></div>
+            <ul>
+              <a class="nav-link" href="#Introduction"><li><h3>Introduction</h3></li></a>
+              <div class="divider"></div> 
+              <a class="nav-link" 
+              href="#Setting_Up_Your_Environment"><li><h3>Setting Up Your Environment</h3></li></a>
+              <div class="divider"></div> 
+              <a class="nav-link" href="#Your_First_Java_Program"><li><h3>Your First Java Program</h3></li></a>
+              <div class="divider"></div>
+              <a class="nav-link" href="#Variables_and_Data_Types"><li><h3>
+    Variables and Data Types</h3></li></a>
+    <div class="divider"></div>
+              <a class="nav-link" href="#If,_Loops,_and_Switch"><li><h3>
+    If, Loops, and Switch</h3></li></a>
+    <div class="divider"></div>
+              <a class="nav-link" href="#Object-Oriented_Programming_(OOP)"><li><h3>Object-Oriented Programming (OOP)</h3></li></a>
+              <div class="divider"></div>
+              <a class="nav-link" href="#Conclusion"><li><h3>Conclusion</h3></li></a>
+              <div class="divider"></div>
+            </ul>
+        </nav>
+      <div>
+      </header>
+      <main id="main-doc">
+        <section id="Introduction" class="main-section">
+          <header>
+            <h2>Introduction</h2>
+          </header>
+          <p>Java is a high-level, class-based, object-oriented programming language designed to have as few implementation dependencies as possible. Created by James Gosling at Sun Microsystems in 1995, Java is now one of the most widely used programming languages in the world.
+
+  <br/><br/>Java is known for its “write once, run anywhere” capability. This means that code written in Java can run on any platform that supports Java without the need for recompilation.
+
+  <br/><br/>In this guide, you’ll learn about Java syntax, variables, data types, control flow, and object-oriented programming fundamentals. No prior programming experience is required.<p>
+        </section>
+        <section id="Setting_Up_Your_Environment"class="main-section">
+          <header>
+            <h2>Setting Up Your Environment</h2>
+          </header>
+          <p>To start coding in Java, you need the following:</p>
+          <h3>
+            ✅ Required Tools:
+          </h3>
+
+          <ul id="required_tools_list">
+            <li>JDK (Java Development Kit) - Use at least version 11+.</li>
+            <li>Text Editor or IDE - Examples include IntelliJ IDEA, Eclipse, or VS Code.</li>
+            <li>Command Line - For compiling and running .java files.</li>
+          </ul>
+
+          <h3>🔧 Steps:</h3>
+          <ul id="steps_list">
+            <li>Install the JDK from <a target="_blank" href="https://www.oracle.com/java/technologies/downloads/?er=221886">Oracle.</a></li>
+            <li>Text Editor or IDE - Examples include IntelliJ IDEA, Eclipse, or VS Code.</li>
+            <li>Command Line - For compiling and running .java files.</li>
+            <li>Set the environment variable JAVA_HOME.</li>
+            <li>Add javac and java to your system PATH.</li>
+            <li>Open your terminal and type java -version to confirm installation.</li>
+            <li>Start coding with any .java file!</li>
+          </ul>
+          <h3>🧠 Pro Tip:</h3>
+          <p>Make sure your IDE is set to use the correct JDK version.</p>
+
+        </section>
+        <section id="Your_First_Java_Program" class="main-section">
+          <header>
+            <h2>Your First Java Program</h2>
+          </header>
+            <p>Let’s begin with the classic "Hello, World!" example:</p>
+            <pre><code>public class HelloWorld {
+        public static void main(String[] args) {
+            System.out.println("Hello, World!");
+        }
+    }</code></pre>
+
+          <p>This simple code does the following:</p>
+          <ul id="hello_world_list">
+            <li>Defines a class called HelloWorld.</li>
+            <li>Inside it, the main() method serves as the entry point for the program.</li>
+            <li><strong>System.out.println()</strong> prints a message to the console.</li>          
+          </ul>
+
+          <h3>✅ Common Mistakes:</h3>
+          <ul id="mistakes_list">
+            <li>Missing semicolon ;</li>
+            <li>Capitalization errors (System not system)</li>
+            <li>File not named HelloWorld.java</li>          
+          </ul>
+
+          <h3>🧾 Summary List:</h3>
+          <ul id="summary_list">
+            <li>Every Java file must have a class.</li>
+            <li>main() is where execution begins.</li>
+            <li>Curly braces {} define code blocks.</li>
+          </ul>
+        </section>
+        <section id="Variables_and_Data_Types" class="main-section">
+          <header>
+            <h2>Variables and Data Types</h2>
+          </header>
+          <p>Java is statically typed, which means all variables must be declared with a type before use.</p>
+          <h3>📋 Common Data Types:</h3>
+          <table id="var_table">
+            
+            <thead>
+              <tr>
+                <th>Type</th>
+                <th>Description</th>
+                <th>Example</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th>int</th>
+                <td>Integer values</td>
+                <td><code>int x = 5;</code></td>
+              </tr>
+              <tr>
+                <th>double</th>
+                <td>Decimal numbers</td>
+                <td><code>double y = 3.14;</code></td>
+              </tr>
+              <tr>
+                <th>boolean</th>
+                <td>True or false</td>
+                <td><code>boolean z = false;</code></td>
+              </tr>
+              <tr>
+                <th>char</th>
+                <td>Single characters</td>
+                <td><code>char grade = 'A';</code></td>
+              </tr>
+              <tr>
+                <th>String</th>
+                <td>Text (object, not a type)</td>
+                <td><code>String name = "Java";</code></td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Java also supports type conversion, both implicit and explicit.<br/><br/>Implicit example:<br/><pre><code>int numInt = 10;
+double numDouble = numInt; // int is implicitly converted to double</code></pre><br/><br/>Explicit example:<br/><pre><code>double numDouble = 15.75;
+int numInt = (int) numDouble; // double is explicitly cast to int</code></pre></p>
+          
+        </section>
+        <section id="If,_Loops,_and_Switch" class="main-section">
+          <header>
+            <h2>If, Loops, and Switch</h2>
+          </header>
+          <p>Java supports various control flow mechanisms to handle decision-making and iteration.</p>
+          <h3>🔁 If-Else:</h3>
+          <pre><code>int number = 10;
+  if (number > 0) {
+      System.out.println("Positive number");
+  } else {
+      System.out.println("Zero or negative number");
+  }</code></pre>
+
+          <h3>🔄 Loops:</h3>
+          <pre><code>for (int i = 0; i < 5; i++) {
+      System.out.println("i = " + i);
+  }</code></pre>
+
+          <h3>🔀 Switch:</h3>
+          <pre><code>char grade = 'B';
+  switch (grade) {
+      case 'A':
+          System.out.println("Excellent");
+          break;
+      case 'B':
+          System.out.println("Good");
+          break;
+      default:
+          System.out.println("Try again");
+  }</code></pre>
+
+          <h3>📑 Loop Types in Java:</h3>
+          <ul id="loop_type_list">
+            <li>for loop – for known iteration counts.</li>
+            <li>while loop – runs while condition is true.</li>
+            <li>do-while loop – runs at least once.</li>
+          </ul>
+          <p>Use loops to repeat logic and if to make decisions.</p>
+        </section>
+
+        <section id="Object-Oriented_Programming_(OOP)" class="main-section">
+          <header>
+            <h2>Object-Oriented Programming (OOP)</h2>
+          </header>
+          <p>Java is object-oriented, meaning everything revolves around classes and objects.</p>
+          <h3>🔧 Class and Object Example:</h3>
+          <pre><code>public class Dog {
+      String name;
+
+      // Constructor
+      public Dog(String name) {
+          this.name = name;
+      }
+
+      // Method
+      public void bark() {
+          System.out.println(name + " says Woof!");
+      }
+
+      public static void main(String[] args) {
+          Dog myDog = new Dog("Fido");
+          myDog.bark();
+      }
+  }</code></pre>
+          <h3>📘 Key OOP Concepts:</h3>
+          <ol id="OOP_list">
+            <li>Class – Blueprint for objects.</li>
+            <li>Object – Instance of a class.</li>
+            <li>Encapsulation – Data hiding via access modifiers.</li>
+            <li>Inheritance – One class inherits from another.</li>
+            <li>Polymorphism – Same method behaves differently depending on the object.</li>
+          </ol>
+          <p>Java encourages modular, reusable, and maintainable code through these principles.</p>
+        </section>
+        
+        <section id="Conclusion" class="main-section">
+          <header>
+            <h2>Conclusion</h2>
+          </header>
+          <p>By now, you should understand the core structure of a Java program, how to declare variables, control program flow using if-else and loops, and how Java uses classes and objects to represent real-world entities.</p>
+
+          <h3>📌 Checklist:</h3>
+          <form id="checklist">
+            <ul id="checklist_list">
+              <li><label><input name="checklist" type="checkbox"/>Installed Java and ran your first program.</label>
+              <li><label><input name="checklist" type="checkbox"/>Learned data types and variables.</label>
+              <li><label><input name="checklist" type="checkbox"/>Wrote conditionals and loops.</label>
+              <li><label><input name="checklist" type="checkbox"/>Created a class and an object.</label>
+            </ul>
+          </form>
+          <p>This is just the beginning. Next, you can explore exception handling, file I/O, Java Collections Framework, and more!</p>
+        </section>
+      </main>
+
+      <footer>
+        <address>
+          To learn more about Java programming visit <a href="https://www.w3schools.com/java/" target="_blank">W3school's Java Tutorial.</a>
+        </address>
+      </footer>
+    </div>
+  </body>
+</html>
